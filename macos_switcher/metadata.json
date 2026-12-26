@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/WindowSwitcher",
+    "KPlugin": {
+        "Description": "macOS-inspired window switcher with a horizontal row of animated icons",
+        "Id": "macos_switcher",
+        "License": "GPL-2.0-or-later",
+        "Name": "macOS Switcher",
+        "Version": "1.1"
+    }
+}
